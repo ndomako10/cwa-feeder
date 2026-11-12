@@ -1,9 +1,10 @@
 # cwa-feeder
 
-Copies the ebooks Chaptarr manages into [Calibre-Web Automated](https://github.com/crocodilestick/Calibre-Web-Automated)
-(CWA), with complete metadata written into each file first: title,
+Adds ebooks to [Calibre-Web Automated](https://github.com/crocodilestick/Calibre-Web-Automated)
+(CWA) with complete metadata written into each file first: title,
 author, series and number, description, published date, genre tags,
-ISBN, publisher and Hardcover ID.
+ISBN, publisher and Hardcover ID. The books come from a library that
+Chaptarr manages.
 
 CWA's own metadata fetch searches by title and author and often picks
 the wrong book. Chaptarr already knows each book's exact Hardcover ID
@@ -32,7 +33,7 @@ book imported while CWA was down, is picked up on the next one.
    is already there, so it feeds Chaptarr's copy as a second one.
 
 The library's files are only ever read. The copy is what gets written,
-so a file that is also seeding a torrent is left untouched.
+so a file another program is still using is left untouched.
 
 ### Metadata and its sources
 
